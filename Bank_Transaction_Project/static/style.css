@@ -1,0 +1,23 @@
+body{
+background:#eef2f7;
+font-family:Arial;
+}
+
+.card{
+border-radius:10px;
+box-shadow:0px 4px 12px rgba(0,0,0,0.1);
+}
+
+.balance-box{
+font-size:28px;
+font-weight:bold;
+color:#2c7be5;
+}
+
+.navbar-brand{
+font-weight:bold;
+}
+
+table{
+background:white;
+}
